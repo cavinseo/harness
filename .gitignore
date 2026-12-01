@@ -1,2 +1,5 @@
 .DS_Store
 .claude/
+
+# Example harnesses ship their project-level .claude/ directories
+!examples/*/.claude/
